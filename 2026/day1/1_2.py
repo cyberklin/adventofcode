@@ -15,8 +15,6 @@ def main():
 
     top_ids = [x[0] for x in sorted(ids.items(), key = lambda i: i[1])[:3]]
 
-    print(top_ids)
-
     print('result = ', functools.reduce(operator.mul, top_ids))
 
 if __name__ == "__main__":
